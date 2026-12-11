@@ -42,8 +42,8 @@ async function resolve(req: Request, params: C["params"]) {
 export async function GET(req: Request, { params }: C) {
   try {
     const { demo, path } = await resolve(req, params);
-    if (path === "chatbot-default.svg")
-      return Response.redirect(new URL("/chatbot-default.svg", req.url));
+    if (path === "chatbot-default.svg" || path === "chatpi-icon-192.png")
+      return Response.redirect(new URL(`/${path}`, req.url));
     if (path === "background") {
       // 에이전시가 올린 홈페이지 캡처. 주소에 버전(?v=)이 붙어 잠시 캐시해도 됩니다.
       // 최대 3MB를 DB에서 읽으므로 방문자별로 횟수를 제한합니다.

@@ -513,7 +513,7 @@ export default function BotSettings({ bot }: { bot: Bot }) {
           <label className="block text-sm font-medium text-gray-700 mb-1.5">챗봇 로고</label>
           <div className="flex items-center gap-3">
             <div className="w-14 h-14 shrink-0 rounded-xl border border-gray-200 bg-gray-50 flex items-center justify-center overflow-hidden">
-              <img src={logoUrl || "/chatbot-default.svg"} alt={logoUrl ? "챗봇 로고" : "기본 챗봇 로고"} className="w-full h-full object-contain" />
+              <img src={logoUrl || "/chatpi-icon-192.png"} alt={logoUrl ? "챗봇 로고" : "기본 챗봇 로고"} className="w-full h-full object-contain" />
             </div>
             <label className="px-3 py-2 rounded-lg bg-blue-50 text-blue-700 text-xs font-medium cursor-pointer hover:bg-blue-100">
               {logoUploading ? "업로드 중..." : "이미지 선택"}

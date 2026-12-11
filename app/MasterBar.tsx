@@ -6,7 +6,7 @@ export default function MasterBar({ tenantName }: { tenantName: string }) {
   return (
     <header className="master-bar">
       <Link href="/admin" className="master-brand">
-        <Image src="/logo.png" alt="Ideal AI" width={96} height={30} unoptimized priority style={{ width: 96, height: "auto" }} />
+        <Image src="/chatpi-logo.png" alt="챗피" width={78} height={28} unoptimized priority style={{ width: 78, height: "auto" }} />
         <span>플랫폼 관리</span>
       </Link>
       <div className="master-account">

@@ -128,7 +128,7 @@
     }
     const title = settings.title || "💬 Ideal AI";
     const greeting = settings.greeting || null;
-    const defaultLogo = `${endpoint}/chatbot-default.svg`;
+    const defaultLogo = `${endpoint}/chatpi-icon-192.png`;
     function safeLogo(value) {
       if (typeof value !== "string" || value.length > 2800000) return defaultLogo;
       if (/^data:image\/(?:png|jpeg|webp|gif);base64,[A-Za-z0-9+/]+={0,2}$/.test(value)) return value;

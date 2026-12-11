@@ -387,7 +387,7 @@ export default function BotWorkspace({
           </form>
           <div className="cp-logo-editor">
             <img
-              src={draft.logo_url || "/chatbot-default.svg"}
+              src={draft.logo_url || "/chatpi-icon-192.png"}
               width={56}
               height={56}
               alt="챗봇 로고"
