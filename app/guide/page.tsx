@@ -100,7 +100,7 @@ export default function GuidePage() {
     <div className="max-w-3xl">
       <div className="mb-8">
         <h2 className="text-2xl font-bold text-gray-900">시작 가이드</h2>
-        <p className="text-sm text-gray-500 mt-1">Ideal AI Chatbot SDK를 처음 사용하신다면 순서대로 따라해보세요</p>
+        <p className="text-sm text-gray-500 mt-1">챗피를 처음 사용하신다면 순서대로 따라해보세요</p>
       </div>
 
       {/* Steps */}

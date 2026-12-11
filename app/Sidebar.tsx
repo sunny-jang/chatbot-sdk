@@ -57,10 +57,10 @@ export default function Sidebar({
       >
         <Link href="/" className="workspace-brand">
           <Image
-            src="/logo.png"
-            alt="Ideal AI"
-            width={115}
-            height={36}
+            src="/chatpi-logo.png"
+            alt="챗피"
+            width={90}
+            height={33}
             unoptimized
             priority
           />

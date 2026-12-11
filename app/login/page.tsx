@@ -58,13 +58,13 @@ export default function LoginPage() {
       <section>
         <Link href="/" className="auth-brand">
           <Image
-            src="/logo.png"
-            alt="Ideal AI"
-            width={120}
-            height={36}
+            src="/chatpi-logo.png"
+            alt="챗피"
+            width={100}
+            height={37}
             priority
             unoptimized
-            style={{ width: 120, height: "auto" }}
+            style={{ width: 100, height: "auto" }}
           />
           <span>에이전시 워크스페이스</span>
         </Link>

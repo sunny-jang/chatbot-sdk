@@ -54,12 +54,12 @@ export default async function CustomerWorkspace({
       <header className="cp-header">
         <div className="cp-brand">
           <Image
-            src="/logo.png"
-            alt="Ideal AI"
-            width={88}
+            src="/chatpi-logo.png"
+            alt="챗피"
+            width={72}
             height={26}
             unoptimized
-            style={{ width: 88, height: "auto" }}
+            style={{ width: 72, height: "auto" }}
           />
           <span className="cp-brand-divider" aria-hidden="true" />
           <span className="cp-brand-customer">

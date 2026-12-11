@@ -82,7 +82,7 @@
   try { if(proactivePreviewToken)proactivePreviewClaims=JSON.parse(atob(proactivePreviewToken.split(".")[0].replace(/-/g,"+").replace(/_/g,"/"))); } catch { /* Invalid preview is rejected by server. */ }
 
   if (!botId || !endpoint || !botToken) {
-    console.error("[Ideal AI Chatbot SDK] data-bot-id, data-endpoint and data-bot-token are required");
+    console.error("[챗피] data-bot-id, data-endpoint and data-bot-token are required");
     return;
   }
 
@@ -128,7 +128,7 @@
     }
     const title = settings.title || "💬 Ideal AI";
     const greeting = settings.greeting || null;
-    const defaultLogo = `${endpoint}/chatbot-default.svg`;
+    const defaultLogo = `${endpoint}/chatpi-icon-192.png`;
     function safeLogo(value) {
       if (typeof value !== "string" || value.length > 2800000) return defaultLogo;
       if (/^data:image\/(?:png|jpeg|webp|gif);base64,[A-Za-z0-9+/]+={0,2}$/.test(value)) return value;

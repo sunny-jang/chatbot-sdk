@@ -1,4 +1,4 @@
-# IDEAL AI Chatbot SDK 설치 가이드
+# 챗피 설치 가이드
 
 ## 1. 설치
 

@@ -73,7 +73,7 @@ export default function DemoPage() {
       <nav className="flex items-center justify-between px-8 py-4 border-b border-white/10">
         <Link href="/demo" className="flex items-center gap-2.5">
           <span className="bg-white rounded-lg px-2 py-1">
-            <Image src="/logo.png" alt="Ideal AI" width={120} height={25} priority className="h-auto w-[120px]" />
+            <Image src="/chatpi-logo.png" alt="챗피" width={96} height={35} priority className="h-auto w-[96px]" />
           </span>
         </Link>
         <div className="flex items-center gap-5 text-sm text-white/60">
