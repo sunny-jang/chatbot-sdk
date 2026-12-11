@@ -46,7 +46,7 @@ export async function initIdealAIChatbot(
   options: IdealAIChatbotOptions,
 ): Promise<IdealAIChatbotInstance> {
   if (typeof window === "undefined" || typeof document === "undefined") {
-    throw new Error("IDEAL AI Chatbot SDK는 브라우저에서만 초기화할 수 있습니다.");
+    throw new Error("챗피 SDK는 브라우저에서만 초기화할 수 있습니다.");
   }
 
   const endpoint = validateOptions(options);

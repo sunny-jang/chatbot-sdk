@@ -1,4 +1,4 @@
-# IDEAL AI Chatbot SDK
+# 챗피 (Ideal AI 챗봇 SDK)
 
 웹사이트에 IDEAL AI 챗봇 위젯을 설치하는 브라우저 SDK입니다.
 

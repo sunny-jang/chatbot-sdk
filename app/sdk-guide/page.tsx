@@ -40,7 +40,7 @@ function CodeBlock({ code, tone = "violet" }: { code: string; tone?: "violet" | 
         <i className="h-2 w-2 rounded-full bg-rose-400" />
         <i className="h-2 w-2 rounded-full bg-amber-300" />
         <i className="h-2 w-2 rounded-full bg-emerald-400" />
-        <span className="ml-2 font-mono text-[10px] tracking-widest text-slate-500">IDEAL AI / SDK</span>
+        <span className="ml-2 font-mono text-[10px] tracking-widest text-slate-500">챗피 / SDK</span>
       </div>
       <pre className={`overflow-x-auto p-5 text-[12px] leading-6 ${tone === "blue" ? "text-sky-300" : "text-violet-300"}`}>
         {code}
@@ -67,7 +67,7 @@ export default function SdkGuidePage() {
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_0_4px_#d1fae5]" />
               NPM v0.1.0 · PUBLIC
             </div>
-            <p className="mb-3 font-mono text-xs font-semibold text-violet-600">IDEAL AI CHATBOT SDK</p>
+            <p className="mb-3 font-mono text-xs font-semibold text-violet-600">챗피 · AI 챗봇 SDK</p>
             <h1 className="max-w-2xl text-[44px] font-bold leading-[1.08] tracking-[-.055em] text-[#17172f]">
               고객 사이트에 챗봇을<br />3분 안에 연결하세요.
             </h1>

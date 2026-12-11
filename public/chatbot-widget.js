@@ -82,7 +82,7 @@
   try { if(proactivePreviewToken)proactivePreviewClaims=JSON.parse(atob(proactivePreviewToken.split(".")[0].replace(/-/g,"+").replace(/_/g,"/"))); } catch { /* Invalid preview is rejected by server. */ }
 
   if (!botId || !endpoint || !botToken) {
-    console.error("[Ideal AI Chatbot SDK] data-bot-id, data-endpoint and data-bot-token are required");
+    console.error("[챗피] data-bot-id, data-endpoint and data-bot-token are required");
     return;
   }
 

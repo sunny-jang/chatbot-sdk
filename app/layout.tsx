@@ -12,8 +12,8 @@ import { auth } from "@/auth";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ideal AI Chatbot SDK",
-  description: "Ideal AI Chatbot SDK Admin Panel",
+  title: "챗피 — AI 챗봇 SDK",
+  description: "챗피 관리자",
 };
 
 export default async function RootLayout({
